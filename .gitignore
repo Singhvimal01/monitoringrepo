@@ -1,0 +1,4 @@
+app.log
+file.tmp
+*.log
+*.tmp
